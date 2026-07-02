@@ -1,0 +1,111 @@
+
+
+
+
+* {
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+h1 {
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+
+.tabs {
+
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 12px 24px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+.tab.active {
+    background: royalblue;
+    color: white;
+}
+
+
+
+
+
+.contents {
+    width: 700px;
+
+    margin: auto;
+}
+
+.content {
+    display: none;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.15);
+}
+
+
+.content.active {
+    display: block;
+}
+
+.long-text {
+    height: 2200px;
+    padding-top: 100px;
+    text-align: center;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,.6);
+    justify-content: center;
+    align-items: center;
+}
+
+
+.modal.show {
+    display: flex;
+}
+
+.modal-box {
+    width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    position: relative;
+    text-align: center;
+}
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+
+

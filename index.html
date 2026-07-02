@@ -1,0 +1,78 @@
+
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal Slider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <h1>Домашнее задание</h1>
+
+
+
+    <div class="tabs">
+        <button class="tab active">Первый</button>
+        <button class="tab">Второй</button>
+
+        <button class="tab">Третий</button>
+    </div>
+
+    <div class="contents">
+        <div class="content active">
+            <h2>Первый таб</h2>
+            <p>Это содержимое первого таба.</p>
+        </div>
+
+        <div class="content">
+            <h2>Второй таб</h2>
+            <p>Это содержимое второго таба.</p>
+        </div>
+
+        <div class="content">
+            <h2>Третий таб</h2>
+            <p>Это содержимое третьего таба.</p>
+        </div>
+    </div>
+
+    <div class="long-text">
+
+        <h2>Прокрути страницу вниз</h2>
+        <p>Здесь специально добавлен длинный блок, чтобы можно было дойти до конца страницы и открыть модальное окно.</p>
+    </div>
+
+
+
+    <div class="modal" id="scrollModal">
+        <div class="modal-box">
+            <button class="close" id="closeScrollModal">×</button>
+            <h2>Модальное окно</h2>
+            <p>Вы дошли до конца страницы.</p>
+        </div>
+    </div>
+
+    <div class="modal" id="timeModal">
+        <div class="modal-box">
+            <button class="close" id="closeTimeModal">×</button>
+            <h2>Модальное окно</h2>
+            <p>Прошло 10 секунд после открытия сайта.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
